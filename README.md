@@ -23,10 +23,7 @@ guardrails and politely refuses topics outside its specialty.
 | Security | Helmet headers, CORS allow-list, input validation, bcrypt, no secrets in the browser |
 | Admin | Dashboard with users, activity, reply speed, satisfaction, cache hits and refused messages |
 
-## How this follows the 14-day plan
 
-| Day | Topic | Where it lives |
-| --- | --- | --- |
 | 1 | Project setup and architecture | This repo; `docs/API.md`; `backend/src/models/` for the schema |
 | 2 | Database design, auth | `models/User.js`, `models/Chat.js`, `routes/auth.js`, `middleware/auth.js` |
 | 3 | AI integration | `services/gemini.js`, `POST /api/chat`, `postman/` collection |
@@ -42,7 +39,7 @@ guardrails and politely refuses topics outside its specialty.
 | 13 | Deployment | `docs/DEPLOYMENT.md`, `render.yaml` |
 | 14 | Documentation and future plans | This file, `docs/API.md`, the list below |
 
-**One deliberate difference from the plan:** the frontend uses **React + Vite + Tailwind** instead of Next.js.
+**One deliberate difference from the plan:** the frontend uses **React + Vite + Tailwind** .
 This project is a single-page chat app with no server-rendered pages, so Next.js would add complexity without
 benefit. Login uses **JWT from the Express backend**, which works the same either way. If you later move to Next.js,
 the components, `api.js` and `useChat.js` can be copied over almost unchanged.
