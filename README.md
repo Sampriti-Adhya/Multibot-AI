@@ -24,20 +24,6 @@ guardrails and politely refuses topics outside its specialty.
 | Admin | Dashboard with users, activity, reply speed, satisfaction, cache hits and refused messages |
 
 
-| 1 | Project setup and architecture | This repo; `docs/API.md`; `backend/src/models/` for the schema |
-| 2 | Database design, auth | `models/User.js`, `models/Chat.js`, `routes/auth.js`, `middleware/auth.js` |
-| 3 | AI integration | `services/gemini.js`, `POST /api/chat`, `postman/` collection |
-| 4 | Chat UI with Tailwind | `frontend/src/components/ChatWindow.jsx`, `MessageBubble.jsx` |
-| 5 | Loading indicators, frontend auth, history | typing dots, `AuthScreen.jsx`, `Sidebar.jsx`, `routes/chats.js` |
-| 6 | Error handling, rate limits, query tuning | `utils/errors.js`, `utils/timeout.js`, `middleware/rateLimit.js`, indexes in the models |
-| 7 | Testing and refinement | `backend/test/`, `docs/TESTING.md` |
-| 8 | Real-time chat | `backend/src/sockets/index.js`, `frontend/src/hooks/useChat.js` |
-| 9 | Personalisation, ratings, categories | `SettingsModal.jsx`, rating route, `STYLES` in `config/domains.js` |
-| 10 | Security and performance | Helmet and CORS in `app.js`, `utils/validators.js`, `services/cache.js` |
-| 11 | Admin panel and analytics | `routes/admin.js`, `AdminDashboard.jsx` |
-| 12 | Final testing | `docs/TESTING.md` checklist |
-| 13 | Deployment | `docs/DEPLOYMENT.md`, `render.yaml` |
-| 14 | Documentation and future plans | This file, `docs/API.md`, the list below |
 
 **One deliberate difference from the plan:** the frontend uses **React + Vite + Tailwind** .
 This project is a single-page chat app with no server-rendered pages, so Next.js would add complexity without
