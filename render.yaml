@@ -1,0 +1,26 @@
+# Render "Blueprint": lets you create the backend from this file (Render dashboard > New > Blueprint).
+# Values marked `sync: false` are asked for in the dashboard, so secrets never live in Git.
+services:
+  - type: web
+    name: ai-chatbot-api
+    runtime: node
+    rootDir: backend
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+      - key: ADMIN_EMAILS
+        sync: false
+      - key: CLIENT_ORIGIN
+        sync: false
