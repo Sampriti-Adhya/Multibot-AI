@@ -162,3 +162,14 @@ Frontend on Vercel, backend on Render, database on MongoDB Atlas. Step by step i
 * Export a chat as PDF or Markdown.
 * A feedback form and a way to review thumbs-down replies to improve the prompts.
 * Redis for the cache and rate limiter, and automated end-to-end tests (Playwright).
+
+  ## Documentation link:
+     link : https://drive.google.com/file/d/1SjXMuXKIGtMSYv1BbHAb_Hj7oGymblja/view?usp=drive_link
+  
+  ## Deploy Link:
+     Frontend : https://multibot-ai.vercel.app/
+     Backend : https://multibot-ai.onrender.com/
+
+  ## Video demo link:
+    link: https://drive.google.com/file/d/1mmpVhzSqits_SZTFBo7Q7mNirp0KQbfO/view?usp=drive_link
+  
